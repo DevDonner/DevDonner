@@ -1,8 +1,8 @@
-# Hey, I'm Josh 👋
+# DevDonner here, also known as Joshua Angelo.
 
-I'm a software developer who can't stop building things. Most of what I make ends up as a little lab you can play with right in your browser, so the best way to see my work is on my site:
+I'm a software developer who likes to add personal touches to any code that I ship. I user test my own software with the mindset that the user experience comes first.
 
-### 👉 [devdonner.com](https://devdonner.com)
+###  [devdonner.com](https://devdonner.com)
 
 ## Stuff you can try right now
 
@@ -23,12 +23,13 @@ Up next is **Rudimo**, an Android card game that teaches you to actually read co
 - I spent three years at Intel, first in Intel Labs on assistive tech (ACAT), then on open source security.
 - These days I run software and media at Living Islands, a nonprofit I co-founded.
 - I mostly write **TypeScript, Python, Go and C++**, with some Lua, C# and Docker mixed in, and I'll happily pick up whatever the job needs.
+- A lot of focus lately has been improving how I use agentic coding to hit that *10x engineer* developer mantra
 
 ## I'm looking for my next role
 
 I'm after a junior or remote software developer job, general programming. If something I built caught your eye, I'd love to chat:
 
-- 🌐 [devdonner.com](https://devdonner.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/joshua-a-98079a112)
+-  [devdonner.com](https://devdonner.com)
+-  [LinkedIn](https://www.linkedin.com/in/joshua-a-98079a112)
 
 Two cats supervise most of my commits, so any bugs are technically theirs.
